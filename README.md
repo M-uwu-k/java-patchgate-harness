@@ -60,8 +60,3 @@ python -m java_patchgate_harness run --task path/to/case.json --provider openai
 ```
 
 See [Architecture](docs/ARCHITECTURE.md) for the test layout, tool limits, and Docker runner. Run the Python tests with `python -m unittest discover -s tests -v`.
-
-## References
-
-- Evaluation design and run evidence. [duchenyang-stu/repoharness](https://github.com/duchenyang-stu/repoharness/blob/main/docs/eval-design.md) · [Conradgui/repo-harness](https://github.com/Conradgui/repo-harness#readme)
-- The two FastCSV source snapshots retain their upstream MIT license. [Provenance](evals/README.md)

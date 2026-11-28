@@ -60,8 +60,3 @@ python -m java_patchgate_harness run --task path/to/case.json --provider openai
 ```
 
 隐藏测试怎么放、工具如何限制修改、Docker 怎么执行，见 [架构](docs/ARCHITECTURE.zh-CN.md)。运行项目测试用 `python -m unittest discover -s tests -v`。
-
-## 参考
-
-- 评测设计与执行证据。 [duchenyang-stu/repoharness](https://github.com/duchenyang-stu/repoharness/blob/main/docs/eval-design.md) · [Conradgui/repo-harness](https://github.com/Conradgui/repo-harness#readme)
-- 两份 FastCSV 源码快照保留了上游的 MIT 许可证。 [版本出处](evals/README.zh-CN.md)
