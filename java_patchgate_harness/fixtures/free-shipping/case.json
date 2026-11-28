@@ -1,0 +1,23 @@
+{
+  "id": "free-shipping",
+  "title": "免邮金额边界",
+  "issue": "订单满 50 元即享免邮，金额以分计。空订单仍返回零运费。",
+  "project": ".",
+  "expected_failures": [
+    "demo.ShippingFeeTest#freeExactlyAtThreshold"
+  ],
+  "editable_files": [
+    "src/main/java/demo/ShippingFee.java"
+  ],
+  "scripted_edit": {
+    "path": "src/main/java/demo/ShippingFee.java",
+    "before": "subtotalCents > 5000",
+    "after": "subtotalCents >= 5000"
+  },
+  "hidden_tests": [
+    "src/test/java/demo/ShippingFeeHiddenTest.java"
+  ],
+  "hidden_expected_failures": [
+    "demo.ShippingFeeHiddenTest#thresholdAppliesToMultipleItems"
+  ]
+}

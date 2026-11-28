@@ -1,0 +1,20 @@
+{
+  "id": "fastcsv-skip-eof",
+  "title": "FastCSV 跳过文件末尾记录",
+  "issue": "读取 CSV 时，调用 skipLines 用谓词查找一条不存在的行。如果最后一行没有换行符，查找报错后再遍历读取器，已跳过的最后一行不应重新成为记录。正常跳过首行和成功匹配仍应工作。",
+  "project": "project",
+  "expected_failures": [
+    "javapatchgate.fastcsv.SkipAtEofTest#doesNotReemitUnterminatedLineAfterNoMatch"
+  ],
+  "editable_files": [
+    "src/main/java/de/siegmar/fastcsv/reader/CsvReader.java",
+    "src/main/java/de/siegmar/fastcsv/reader/StrictCsvParser.java",
+    "src/main/java/de/siegmar/fastcsv/reader/RelaxedCsvParser.java"
+  ],
+  "hidden_tests": [
+    "src/test/java/javapatchgate/fastcsv/SkipAtEofHiddenTest.java"
+  ],
+  "hidden_expected_failures": [
+    "javapatchgate.fastcsv.SkipAtEofHiddenTest#doesNotReemitUnterminatedSingleLine"
+  ]
+}

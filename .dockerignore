@@ -1,0 +1,8 @@
+**
+!java_patchgate_harness/
+!java_patchgate_harness/fixtures/
+!java_patchgate_harness/fixtures/return-window/
+!java_patchgate_harness/fixtures/return-window/**
+!docker/
+!docker/test-entrypoint.sh
+**/target/

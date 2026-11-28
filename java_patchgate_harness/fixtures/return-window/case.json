@@ -1,0 +1,23 @@
+{
+  "id": "return-window",
+  "title": "退货期限边界",
+  "issue": "普通商品的新退货政策允许收货后 15 天内退货，含第 15 天。负数和特价商品仍应拒绝。",
+  "project": ".",
+  "expected_failures": [
+    "demo.ReturnWindowTest#withinNewDeadline"
+  ],
+  "editable_files": [
+    "src/main/java/demo/ReturnWindow.java"
+  ],
+  "scripted_edit": {
+    "path": "src/main/java/demo/ReturnWindow.java",
+    "before": "elapsedDays <= 7",
+    "after": "elapsedDays <= 15"
+  },
+  "hidden_tests": [
+    "src/test/java/demo/ReturnWindowHiddenTest.java"
+  ],
+  "hidden_expected_failures": [
+    "demo.ReturnWindowHiddenTest#middleOfExtendedWindowStillQualifies"
+  ]
+}

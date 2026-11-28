@@ -1,0 +1,24 @@
+{
+  "id": "cart-total",
+  "title": "购物车多件商品小计",
+  "issue": "订单小计应按所有行的单价乘购买数量再求和。零数量行不计入总额，空购物车仍返回零。检查购物车汇总调用的行金额逻辑。",
+  "project": ".",
+  "expected_failures": [
+    "demo.CartTotalTest#usesQuantityForPositiveSubtotal"
+  ],
+  "editable_files": [
+    "src/main/java/demo/CartTotal.java",
+    "src/main/java/demo/CartLine.java"
+  ],
+  "hidden_tests": [
+    "src/test/java/demo/CartTotalHiddenTest.java"
+  ],
+  "hidden_expected_failures": [
+    "demo.CartTotalHiddenTest#addsMixedQuantities"
+  ],
+  "scripted_edit": {
+    "path": "src/main/java/demo/CartLine.java",
+    "before": "return unitPriceCents;",
+    "after": "return unitPriceCents * quantity;"
+  }
+}

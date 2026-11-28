@@ -1,0 +1,18 @@
+{
+  "id": "fastcsv-quote-eof",
+  "title": "FastCSV 未闭合引号字段",
+  "issue": "FastCSV 允许未闭合引号时，字段在文件末尾可能以转义后的双引号结束。输入由一个开引号、A 和两个连续的引号组成时，读取到的字段应包含 A 和一个双引号。闭合字段以及未启用容错时的行为应保持。",
+  "project": "project",
+  "expected_failures": [
+    "javapatchgate.fastcsv.QuoteAtEofTest#keepsEscapedQuoteAtEof"
+  ],
+  "editable_files": [
+    "src/main/java/de/siegmar/fastcsv/reader/StrictCsvParser.java"
+  ],
+  "hidden_tests": [
+    "src/test/java/javapatchgate/fastcsv/QuoteAtEofHiddenTest.java"
+  ],
+  "hidden_expected_failures": [
+    "javapatchgate.fastcsv.QuoteAtEofHiddenTest#preservesSameQuoteInTrailingColumn"
+  ]
+}

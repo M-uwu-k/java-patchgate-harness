@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "java-patchgate-harness"
+version = "0.2.0"
+description = "A patch verification harness for Java Maven functional fixes"
+requires-python = ">=3.10"
+
+[tool.setuptools.package-data]
+java_patchgate_harness = ["fixtures/*/*.json", "fixtures/*/pom.xml", "fixtures/*/src/main/java/demo/*.java", "fixtures/*/src/test/java/demo/*.java", "fixtures/*/hidden/src/test/java/demo/*.java"]
+
+[tool.setuptools.packages.find]
+include = ["java_patchgate_harness"]
